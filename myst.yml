@@ -1,7 +1,4 @@
 version: 1
-extends:
-- https://raw.githubusercontent.com/impact-scholars/impact-scholars.github.io/v0.2.0/nexus.yml
-- https://raw.githubusercontent.com/impact-scholars/isp-actions-config/v0.2.0/isp-micropublication-2025.yml
 
 project:
   authors:
@@ -74,6 +71,8 @@ project:
   github: https://github.com/impact-scholars/yegarmina-2026-coupling-predict-choice
   options:
     youtube: https://youtu.be/bG0QwhbYmwc?t=4116
+    oaktree-sapling:
+      edition: isp-micropublication-2025
   downloads:
   - title: Seminar Presentation
     url: https://youtu.be/bG0QwhbYmwc?t=4116
@@ -83,7 +82,6 @@ project:
   exports:
   - format: typst
     id: typst-pdf
-    template: https://github.com/impact-scholars/isp-lapreprint-typst.git
     articles:
     - file: index.md
       title:
